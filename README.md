@@ -2,6 +2,10 @@
 
 A conversational AI agent for diagnosing refrigerator and dishwasher problems and recommending genuine OEM parts from PartSelect.com. Built with FastAPI + Claude (Anthropic) + Supabase.
 
+### Project Links
+
+[🎥 Video Demo](https://www.loom.com/share/152bfad507e3480bb68376954f37a959) · [💻 Frontend Repository](https://github.com/lorraine-xu/partselect-frontend)
+
 ---
 
 ## Architecture Overview
